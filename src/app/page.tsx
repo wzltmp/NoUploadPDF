@@ -1,5 +1,11 @@
-import { ArrowDownRight, Check, FileLock2, LockKeyhole } from "lucide-react";
+import { AppWindow, ArrowDownRight, Check, Download, FileLock2, FileText, LockKeyhole } from "lucide-react";
 import { toolGroups, tools } from "@/lib/tools";
+
+const steps = [
+  { label: "Choose a PDF", icon: FileText },
+  { label: "Your browser does the work", icon: AppWindow },
+  { label: "Download the result", icon: Download },
+];
 
 function DocumentArt() {
   return (
@@ -50,6 +56,17 @@ export default function Home() {
             </ul>
           </div>
           <DocumentArt />
+        </section>
+        <section aria-labelledby="how-it-works-heading" className="grid gap-3 border-t border-line py-5 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-8">
+          <h2 id="how-it-works-heading" className="font-semibold tracking-tight">How it works</h2>
+          <ol role="list" className="grid gap-3 sm:grid-cols-3">
+            {steps.map(({ label, icon: Icon }) => (
+              <li key={label} className="flex items-center gap-2 text-sm font-medium text-muted">
+                <Icon aria-hidden="true" size={18} strokeWidth={1.65} className="shrink-0 text-accent" />
+                {label}
+              </li>
+            ))}
+          </ol>
         </section>
         <section id="tools" aria-labelledby="tools-heading" className="scroll-mt-6 border-t border-line pt-8 pb-16">
           <div className="mb-5 flex items-baseline gap-3">

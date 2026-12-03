@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans Variable", sans-serif;
+  --color-ink: #342923;
+  --color-muted: #6b584d;
+  --color-accent: #aa4529;
+  --color-canvas: #faf5ed;
+  --color-card: #fffaf3;
+  --color-line: #e4d4c4;
+  --color-badge: #f2e9de;
+}
+
+body { @apply bg-canvas font-sans text-ink antialiased; }
+.frame { @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-14; }
+:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
+::selection { background: #f5c5a9; }
+
+.document-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(10rem, 17vw, 15rem);
+  overflow: hidden;
+  border-radius: 0.85rem;
+  background: #f0cfb4;
+}
+.paper-stack { position: relative; width: 6.8rem; height: 8.5rem; transform: rotate(8deg); }
+.sheet { position: absolute; inset: 0; border-radius: 3px; }
+.back-sheet { background: #96432c; transform: translate(-24%, 2%) rotate(-24deg); }
+.middle-sheet { background: #d78760; transform: translate(-12%, 0) rotate(-12deg); }
+.front-sheet {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 15px;
+  color: #8e402a;
+  background: #fff7e6;
+  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+}
+.paper-fold { position: absolute; right: 0; top: 0; width: 22px; height: 22px; background: #ecb68d; }
+.paper-lines { display: grid; gap: 4px; width: 100%; }
+.paper-lines i { height: 2px; background: #dfbda0; }
+.paper-lines i:last-child { width: 68%; }
+.paper-type { font-size: 14px; font-weight: 750; letter-spacing: 0.06em; }
+@media (max-width: 47.99rem) {
+  .paper-stack { transform: scale(.85) rotate(8deg); }
+}

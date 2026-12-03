@@ -4,7 +4,7 @@ import { toolGroups, tools } from "@/lib/tools";
 const steps = [
   { label: "Choose a PDF", icon: FileText },
   { label: "Your browser does the work", icon: AppWindow },
-  { label: "Download the result", icon: Download },
+  { label: "Download the finished file", icon: Download },
 ];
 
 function DocumentArt() {

@@ -41,3 +41,14 @@ The preview lets a reviewer try the changed revision in a browser before it reac
 
 **What it costs.** Even a small change waits for checks and a preview build. Previews consume deployment capacity
 on the Hobby plan, and someone must maintain the CI workflow and preview integration.
+
+## 4. Give each tool a permanent address
+
+**Question.** What happens to a tool’s address when its display name changes?
+
+**Decision.** Assign each tool a unique, fixed `slug` in the [tool registry](../src/lib/tools.ts).
+Use that value for its home-page link and its route at `/tools/<slug>`. Edit the display name independently.
+
+**Why.** Visitors can return to a bookmark or follow a shared link after a tool is renamed.
+
+**What it costs.** Each new tool needs its own slug. Once published, that slug is reserved for the same tool.

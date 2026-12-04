@@ -4,9 +4,9 @@ Each checkbox is one chat’s work. Tick it after checking the result described 
 
 ## Foundation
 
-- [ ] **1. Branded favicon.** Give the site a tab icon showing a PDF page with a lock in the site accent, `#aa4529`.
+- [ ] **1. Branded favicon.** Give the site a metallic space rocket as its tab icon.
   Open the home page in a fresh browser tab, inspect the icon the page serves, and verify the branded mark is visible.
-- [ ] **2. Tool pages.** Build a page for each entry in the [tool registry](../src/lib/tools.ts).
+- [x] **2. Tool pages.** Build a page for each entry in the [tool registry](../src/lib/tools.ts).
   Follow all eleven home-page cards to distinct URLs. Reload each URL and verify that the name, description
   and “Coming soon” status match its registry entry.
 - [ ] **3. Shared tool shell.** Move the common tool-page layout into one shell with a place for tool-specific controls.

@@ -39,8 +39,7 @@ until its workflow is available. The [tool registry](../src/lib/tools.ts) suppli
 - **Cost.** The site must fit Vercel’s free Hobby plan. Serving the app must require no paid PDF service,
   server-side file processing or remote file storage.
 
-Use the site’s single accent colour, `#aa4529`, for the favicon showing a PDF page with a lock.
-The colour comes from the [site stylesheet](../src/app/globals.css).
+Use a metallic space rocket for the browser tab icon.
 
 ## Out of scope
 

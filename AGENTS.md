@@ -21,6 +21,7 @@ Use `npm run build:webpack` when checking the production build locally.
 ## NoUploadPDF
 
 NoUploadPDF offers PDF tools that run in the browser. Files stay on the user's device.
+Start each chat by reading the [requirements](docs/requirements.md), [decisions](docs/decisions.md), and [tasks](docs/tasks.md). Tick off completed tasks and update the relevant decision record when a decision changes.
 
 ## Project layout
 

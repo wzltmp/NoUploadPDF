@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>NoUploadPDF rocket</title>
+  <defs>
+    <linearGradient id="hull">
+      <stop stop-color="#64748b"/>
+      <stop offset=".30" stop-color="#f8fafc"/>
+      <stop offset=".53" stop-color="#cbd5e1"/>
+      <stop offset="1" stop-color="#475569"/>
+    </linearGradient>
+    <linearGradient id="fins" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e2e8f0"/>
+      <stop offset=".52" stop-color="#8295ac"/>
+      <stop offset="1" stop-color="#334155"/>
+    </linearGradient>
+  </defs>
+  <g transform="rotate(42 32 32)" stroke="#263547" stroke-width="2" stroke-linejoin="round">
+    <path fill="#f59e38" stroke="#aa4529" d="M26 48q-1 8 6 20 7-12 6-20Z"/>
+    <path fill="#ffe6a3" stroke="none" d="M29 49q0 7 3 12 3-6 3-12Z"/>
+    <path fill="url(#fins)" d="M22 27Q9 33 7 51l16-8Zm20 0q13 6 15 24l-16-8Z"/>
+    <path fill="url(#hull)" d="M32-5Q12 13 21 43l4 6h14l4-6Q52 13 32-5Z"/>
+    <circle cx="32" cy="21" r="6.5" fill="#286383" stroke="#edf4f8" stroke-width="2.5"/>
+    <path fill="#475569" d="M23 44h18l-3 7H26Z"/>
+  </g>
+</svg>

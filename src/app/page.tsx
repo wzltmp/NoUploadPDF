@@ -1,4 +1,5 @@
 import { ArrowDownRight, Check, FileLock2, LockKeyhole } from "lucide-react";
+import Link from "next/link";
 import { toolGroups, tools } from "@/lib/tools";
 
 function DocumentArt() {
@@ -61,14 +62,22 @@ export default function Home() {
               <section key={group} aria-labelledby={`group-${group}`}>
                 <h3 id={`group-${group}`} className="mb-3 text-sm font-semibold text-muted">{group}</h3>
                 <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {tools.filter((tool) => tool.group === group).map(({ id, name, description, icon: Icon, status }) => (
-                    <li key={id} className="rounded-xl border border-line bg-card px-5 py-5 sm:px-6">
-                      <div className="mb-5 flex items-start justify-between gap-3">
-                        <Icon aria-hidden="true" size={27} strokeWidth={1.65} className="text-accent" />
-                        <span className="rounded-full bg-badge px-2.5 py-1 text-xs leading-none font-medium text-muted">{status}</span>
-                      </div>
-                      <h4 className="text-xl font-semibold tracking-tight">{name}</h4>
-                      <p className="mt-1 text-sm leading-relaxed text-muted">{description}</p>
+                  {tools.filter((tool) => tool.group === group).map(({ slug, name, description, icon: Icon, status }) => (
+                    <li key={slug}>
+                      <Link
+                        href={`/tools/${slug}`}
+                        aria-labelledby={`title-${slug}`}
+                        className="block h-full rounded-xl border border-line bg-card p-5 hover:border-accent sm:px-6"
+                      >
+                        <div className="mb-5 flex items-start justify-between gap-3">
+                          <Icon aria-hidden="true" size={27} strokeWidth={1.65} className="text-accent" />
+                          <span className="rounded-full bg-badge px-2.5 py-1 text-xs font-medium text-muted">
+                            {status}
+                          </span>
+                        </div>
+                        <h4 id={`title-${slug}`} className="text-xl font-semibold tracking-tight">{name}</h4>
+                        <p className="mt-1 text-sm leading-relaxed text-muted">{description}</p>
+                      </Link>
                     </li>
                   ))}
                 </ul>

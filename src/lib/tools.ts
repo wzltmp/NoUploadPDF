@@ -71,3 +71,8 @@ export const tools: Tool[] = [
     icon: Shrink, status: "Coming soon",
   },
 ];
+
+export const groupedTools = toolGroups.map((group) => ({
+  group,
+  tools: tools.filter((tool) => tool.group === group),
+}));

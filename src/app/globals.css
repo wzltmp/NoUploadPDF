@@ -16,34 +16,40 @@ body { @apply bg-canvas font-sans text-ink antialiased; }
 :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 4px; }
 ::selection { background: #f5c5a9; }
 
-.document-art {
-  position: relative;
-  display: grid;
-  place-items: center;
-  height: clamp(10rem, 17vw, 15rem);
-  overflow: hidden;
-  border-radius: 0.85rem;
-  background: #f0cfb4;
+.header-inner { @apply flex flex-wrap items-center gap-x-10 gap-y-0 py-2; }
+.brand { @apply inline-flex items-center gap-2 text-xl font-bold tracking-tight; }
+.site-nav { @apply relative flex flex-wrap items-center gap-x-2; }
+.nav-group { position: relative; }
+.nav-trigger { @apply flex min-h-10 cursor-pointer items-center gap-1 rounded px-2 text-sm font-semibold; }
+.nav-trigger:hover, .nav-group[open] summary { @apply text-accent; }
+.nav-trigger::-webkit-details-marker { display: none; }
+.nav-group[open] summary svg { transform: rotate(180deg); }
+.nav-panel {
+  @apply absolute top-full left-0 z-10 grid min-w-52 gap-1 rounded-lg border border-line bg-card p-1.5;
 }
-.paper-stack { position: relative; width: 6.8rem; height: 8.5rem; transform: rotate(8deg); }
-.sheet { position: absolute; inset: 0; border-radius: 3px; }
-.back-sheet { background: #96432c; transform: translate(-24%, 2%) rotate(-24deg); }
-.middle-sheet { background: #d78760; transform: translate(-12%, 0) rotate(-12deg); }
-.front-sheet {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  padding: 15px;
-  color: #8e402a;
-  background: #fff7e6;
-  clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 22px, 100% 100%, 0 100%);
+.nav-panel a { @apply block rounded px-3 py-2 text-sm font-medium hover:bg-badge focus-visible:bg-badge; }
+
+.home-intro { @apply py-5 lg:py-7; }
+.home-intro h1 { @apply text-3xl lg:text-4xl; }
+.tool-directory { @apply grid gap-3 lg:grid-cols-4 lg:gap-5; }
+.group-heading { @apply mb-1 flex items-baseline justify-between border-t border-line pt-1 lg:mb-2 lg:pt-2; }
+.group-heading h2 { @apply text-sm font-bold text-accent lg:text-lg; }
+.group-status { @apply text-xs text-muted; }
+.tool-list { @apply grid grid-cols-2 gap-1 lg:grid-cols-1 lg:gap-2; }
+.tool-link {
+  @apply flex h-full min-h-10 items-start gap-2 rounded-lg border border-line bg-card px-2 py-1.5;
+  @apply hover:border-accent focus-visible:border-accent lg:gap-3 lg:px-3 lg:py-2.5;
 }
-.paper-fold { position: absolute; right: 0; top: 0; width: 22px; height: 22px; background: #ecb68d; }
-.paper-lines { display: grid; gap: 4px; width: 100%; }
-.paper-lines i { height: 2px; background: #dfbda0; }
-.paper-lines i:last-child { width: 68%; }
-.paper-type { font-size: 14px; font-weight: 750; letter-spacing: 0.06em; }
+.tool-icon { @apply mt-0.5 shrink-0 text-accent; }
+.tool-description { @apply mt-1 hidden text-sm leading-snug text-muted lg:block; }
+.tool-status { @apply mt-1 block text-xs text-muted; }
+
 @media (max-width: 47.99rem) {
-  .paper-stack { transform: scale(.85) rotate(8deg); }
+  .header-inner { @apply gap-x-0; }
+  .site-nav { @apply w-full justify-between gap-x-0; }
+  .nav-group { position: static; }
+  .nav-panel { right: 0; }
+  .nav-trigger { @apply px-0.5 text-xs; }
+  .home-intro { @apply py-3; }
+  .tool-link { @apply text-sm; }
 }

@@ -10,6 +10,15 @@ Visitors can choose a PDF tool, work on files in their browser, and download the
 | Ravi needs to return a client’s form today. | He places his signature on the form and downloads a signed copy to send back to the client. |
 | Meera has photos of her handwritten notes. | She puts the photos in reading order and downloads one PDF with a photo on each page. |
 
+## Home page and navigation
+
+On the first screen, a visitor can see that NoUploadPDF offers free PDF tools that process files in the browser.
+All eleven tool names and their links are visible together on the home page without scrolling or opening a menu.
+
+Every page has a menu at the top with one dropdown per tool group (Organize, Convert, Edit, Optimize).
+Each dropdown links to every tool in its group. A separate About link opens a page explaining what NoUploadPDF does
+and how it keeps files on the visitor’s device.
+
 ## Tools
 
 The home page lists these eleven tools in the order below. Each has its own page and shows “Coming soon”

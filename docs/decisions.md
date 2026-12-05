@@ -52,3 +52,13 @@ Use that value for its home-page link and its route at `/tools/<slug>`. Edit the
 **Why.** Visitors can return to a bookmark or follow a shared link after a tool is renamed.
 
 **What it costs.** Each new tool needs its own slug. Once published, that slug is reserved for the same tool.
+
+## 5. Give the tool list priority on the home page
+
+**Question.** How much of the first screen should the introduction occupy?
+
+**Decision.** Keep the introduction short enough for all eleven tool links to fit alongside it on the first screen.
+
+**Why.** Seeing actions like Merge PDFs and Sign PDF tells a new visitor what the site does and where to start.
+
+**What it costs.** Each new tool calls for another check that the full list still fits.
